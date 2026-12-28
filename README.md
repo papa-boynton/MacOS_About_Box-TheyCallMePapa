@@ -23,7 +23,7 @@
   <a href="#license">License</a>
 </p>
 
-![screenshot](Images/PreviewImage.png)
+![screenshot](Images/PreviewImage.png)![screenshot](Images/PreviewImage2.png)
 
 ## Key Features
 
